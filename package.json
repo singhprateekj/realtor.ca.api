@@ -1,0 +1,52 @@
+{
+  "name": "realtor.ca.api",
+  "version": "1.0.0",
+  "description": "Real Estate Listings",
+  "type": "module",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4.1.2",
+    "@sap-cloud-sdk/resilience": "^4",
+    "@sap-cloud-sdk/util": "^4.1.2",
+    "@sap/cds": "^9",
+    "axios": "^1.13.2",
+    "express": "^4",
+    "hdb": "^2.26.2",
+    "shared_types": "file:../shared_types"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2"
+  },
+  "cds": {
+    "server": {
+      "port": 4005
+    },
+    "hana": {
+      "deploy-format": "hdbtable"
+    },
+    "requires": {
+      "db": {
+        "kind": "hana",
+        "credentials": {
+          "url": "db"
+        }
+      },
+      "ddf_external_srv": {
+        "kind": "odata",
+        "credentials": {
+          "url": "https://ddfapi.realtor.ca/odata/v1"
+        }
+      },
+      "realtor_ddf": {
+        "kind": "odata",
+        "model": "srv/realtor_ddf"
+      }
+    }
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "deploy": "cds build --production && cds deploy --to hana:masterDB-hdi"
+  },
+  "private": true
+}

@@ -1,0 +1,133 @@
+GET http://localhost:4005/odata/v4/realtor-ddf-service/Property
+
+###
+GET http://localhost:4005/odata/v4/realtor-ddf-service/Property?$count=true
+
+# ###
+# GET http://localhost:4005/odata/v4/realtor-ddf-service/PropertyIdentifier
+
+###
+GET http://localhost:4005/odata/v4/realtor-ddf-service/Member
+
+# ###
+# GET http://localhost:4005/odata/v4/realtor-ddf-service/MemberIdentifier
+
+# ###
+# GET http://localhost:4005/odata/v4/realtor-ddf-service/OfficeIdentifier
+
+###
+GET http://localhost:4005/odata/v4/realtor-ddf-service/Destination
+
+
+###
+GET http://localhost:4005/odata/v4/realtor-ddf-service/OpenHouse
+
+###
+GET http://localhost:4005/odata/v4/realtor-ddf-service/Office
+
+
+// POST Requests
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importProperty
+Content-Type: application/json
+
+{
+  "skip": 0,
+  "packet": 5000
+}
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importProperty
+Content-Type: application/json
+
+{
+  "skip": 5000,
+  "packet": 5000
+}
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importProperty
+Content-Type: application/json
+
+{
+  "skip": 10000,
+  "packet": 5000
+}
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importProperty
+Content-Type: application/json
+
+{
+  "skip": 15000,
+  "packet": 5000
+}
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importProperty
+Content-Type: application/json
+
+{
+  "skip": 20000,
+  "packet": 5000
+}
+
+
+# ###
+# POST http://localhost:4005/odata/v4/realtor-ddf-service/importPropertyIdentifier
+# Content-Type: application/json
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+# ###
+# POST http://localhost:4005/odata/v4/realtor-ddf-service/importMemberIdentifier
+# Content-Type: application/json
+
+# ###
+# POST http://localhost:4005/odata/v4/realtor-ddf-service/importOfficeIdentifier
+# Content-Type: application/json
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importDestination
+Content-Type: application/json
+
+{
+  "skip": 0,
+  "packet": 1,
+  "top" : 1
+}
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importOpenHouse
+Content-Type: application/json
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importOffice
+Content-Type: application/json
+
+{
+  "skip": 0,
+  "packet": 5000,
+  "top" : 100
+}
+
+
+###
+
+POST http://localhost:4005/odata/v4/realtor-ddf-service/TestEntity
+Content-Type: application/json
+
+{
+  "DestinationId" : 1,
+  "DestinationType" : 1
+}
+

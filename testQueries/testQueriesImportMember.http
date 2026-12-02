@@ -1,0 +1,88 @@
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 1,
+  "packet": 100,
+  "top" : 100
+}
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 0,
+  "packet": 10000,
+  "top" : 100
+}
+
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 10000,
+  "packet": 10000,
+  "top" : 100
+}
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 20000,
+  "packet": 10000,
+  "top" : 100
+}
+
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 30000,
+  "packet": 10000,
+  "top" : 100
+}
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 40000,
+  "packet": 10000,
+  "top" : 100
+}
+
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 50000,
+  "packet": 10000,
+  "top" : 100
+}
+
+
+
+###
+POST http://localhost:4005/odata/v4/realtor-ddf-service/importMember
+Content-Type: application/json
+
+{
+  "skip": 53500,
+  "packet": 10000,
+  "top" : 100
+}
